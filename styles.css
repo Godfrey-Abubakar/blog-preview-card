@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "figtree";
+  src: url(assets/fonts/Figtree-VariableFont_wght.ttf);
+  font-weight: 100 800;
+  font-size: normal;
+  font-display: swap ;
+}
+
+body {
+  background-color: hsl(47, 88%, 63%);
+  color: hsl(0, 0%, 7%);
+  height: 100vh;
+  display: grid;
+  font-family: "figtree", sans serif;
+  place-items: center;
+}
+
+.card {
+  background-color: hsl(0, 0%, 100%);
+  border: 1px solid black;
+  border-radius: 0.8rem;
+  box-shadow: 5px 5px 0px hsl(0, 0%, 7%);
+  overflow: hidden;
+  width: 30%;
+  max-width: 30%;
+  max-height: 600px;
+  padding: 0.8rem;
+}
+
+.img {
+  border-radius: 0.5rem;
+  width: 100%;
+  aspect-ratio: 1.68 / 1;
+  background-image: url("./assets/images/illustration-article.svg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.learning {
+  background-color: hsl(47, 88%, 63%);
+  display:  inline-block;
+  border-radius: 0.2rem;
+  font-weight: 800;
+  font-size:0.6rem;
+  padding: 0.2rem 0.5rem;
+  margin-top: 1.1rem;
+}
+
+.date {
+  font-weight: 600;
+  font-size: 0.6rem;
+  color: hsl(0, 0%, 7%);
+}
+
+h2, h2 a {
+  font-size: 1.005rem;
+  font-weight: 800;
+  margin: 0.5rem 0;
+  text-decoration: none;
+  color: hsl(0, 0%, 7%);
+}
+
+h2 a:hover {
+  color: hsl(47, 88%, 63%);
+  cursor: pointer;
+}
+
+.description {
+  font-weight: 500;
+  font-size: 0.7rem;
+  line-height: 1rem;
+  color: hsl(0, 0%, 42%);
+  margin-bottom: 0.5rem;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 800;
+  font-size: 0.7rem;
+  color: hsl(0, 0%, 7%);
+  margin-top: 0px;
+}
+
+.author-img {
+  border-radius: 50%;
+  width: 1.3rem;
+  height: 1.3rem;
+  background-image: url("./assets/images/image-avatar.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  flex-shrink: 0;
+}
+
+
+.attribution { 
+  font-size: 0.4rem; 
+  font-weight: 600;
+  text-align: l;
+  color: hsl(0, 0%, 7%);
+  margin : auto;
+}
+
+.attribution a { 
+  color: hsl(0, 0%, 7%); 
+  font-style: italic;
+  font-weight: 800;
+  background-color: hsl(47, 88%, 63%);
+  padding: 0.1rem 0.2rem;
+  border-radius: 0.2rem;
+  text-decoration: none;
+}
+
+.attribution a:hover {
+  background-color: hsl(0, 0%, 42%);
+  color: hsl(47, 88%, 63%);
+}
+
+@media (max-width: 768px) {
+  .card {
+    width: 60%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    width: 90%;
+    max-width: 250px;
+  }
+}
